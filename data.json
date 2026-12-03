@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 17:05 UTC",
- "updated_kst": "2026-12-03 02:05 KST",
+ "updated_utc": "2026-12-03 21:15 UTC",
+ "updated_kst": "2026-12-04 06:15 KST",
  "config": {
   "LIQUIDITY_YEARS": 2,
   "MIN_DOLLAR_VOLUME_M": 500,
@@ -15,339 +15,339 @@
    "name": "Nvidia",
    "name_kr": "엔비디아",
    "sector": "Information Technology",
-   "price": 151.62,
+   "price": 150.57,
    "avg_dollar_vol_b": 32.11,
-   "roll_min_b": 24.88,
-   "interest_ratio": 1.78
+   "roll_min_b": 24.84,
+   "interest_ratio": 1.83
   },
   {
    "ticker": "TSLA",
    "name": "Tesla, Inc.",
    "name_kr": "테슬라",
    "sector": "Consumer Discretionary",
-   "price": 422.8,
+   "price": 424.76,
    "avg_dollar_vol_b": 27.13,
    "roll_min_b": 13.01,
-   "interest_ratio": 0.48
+   "interest_ratio": 0.49
   },
   {
    "ticker": "MU",
    "name": "Micron Technology",
    "name_kr": "마이크론 테크놀로지",
    "sector": "Information Technology",
-   "price": 730.44,
-   "avg_dollar_vol_b": 15.02,
+   "price": 761.1,
+   "avg_dollar_vol_b": 15.08,
    "roll_min_b": 1.98,
-   "interest_ratio": 1.74
+   "interest_ratio": 1.79
   },
   {
    "ticker": "AAPL",
    "name": "Apple Inc.",
    "name_kr": "애플",
    "sector": "Information Technology",
-   "price": 350.95,
-   "avg_dollar_vol_b": 13.23,
+   "price": 346.85,
+   "avg_dollar_vol_b": 13.25,
    "roll_min_b": 10.77,
-   "interest_ratio": 1.24
+   "interest_ratio": 1.23
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
    "name_kr": "마이크로소프트",
    "sector": "Information Technology",
-   "price": 472.0,
-   "avg_dollar_vol_b": 12.0,
+   "price": 467.11,
+   "avg_dollar_vol_b": 12.02,
    "roll_min_b": 8.9,
-   "interest_ratio": 1.21
+   "interest_ratio": 1.24
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
    "name_kr": "메타 플랫폼스",
    "sector": "Communication Services",
-   "price": 643.86,
-   "avg_dollar_vol_b": 10.55,
+   "price": 627.51,
+   "avg_dollar_vol_b": 10.56,
    "roll_min_b": 8.37,
-   "interest_ratio": 0.95
+   "interest_ratio": 0.96
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
    "name_kr": "아마존",
    "sector": "Consumer Discretionary",
-   "price": 262.42,
-   "avg_dollar_vol_b": 10.31,
-   "roll_min_b": 8.18,
-   "interest_ratio": 1.22
+   "price": 258.78,
+   "avg_dollar_vol_b": 10.33,
+   "roll_min_b": 8.25,
+   "interest_ratio": 1.25
   },
   {
    "ticker": "AMD",
    "name": "Advanced Micro Devices",
    "name_kr": "AMD",
    "sector": "Information Technology",
-   "price": 458.54,
-   "avg_dollar_vol_b": 9.84,
+   "price": 490.43,
+   "avg_dollar_vol_b": 9.87,
    "roll_min_b": 3.9,
-   "interest_ratio": 2.18
+   "interest_ratio": 2.19
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet Inc. (Class A)",
    "name_kr": "알파벳 A",
    "sector": "Communication Services",
-   "price": 292.54,
-   "avg_dollar_vol_b": 8.85,
+   "price": 291.71,
+   "avg_dollar_vol_b": 8.87,
    "roll_min_b": 5.25,
-   "interest_ratio": 1.23
+   "interest_ratio": 1.25
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
    "name_kr": "브로드컴",
    "sector": "Information Technology",
-   "price": 338.61,
-   "avg_dollar_vol_b": 8.16,
+   "price": 344.08,
+   "avg_dollar_vol_b": 8.17,
    "roll_min_b": 5.07,
-   "interest_ratio": 1.25
+   "interest_ratio": 1.27
   },
   {
    "ticker": "PLTR",
    "name": "Palantir Technologies",
    "name_kr": "팔란티어 테크놀로지스",
    "sector": "Information Technology",
-   "price": 182.22,
+   "price": 181.77,
    "avg_dollar_vol_b": 7.97,
-   "roll_min_b": 4.31,
-   "interest_ratio": 0.5
+   "roll_min_b": 4.28,
+   "interest_ratio": 0.48
   },
   {
    "ticker": "INTC",
    "name": "Intel",
    "name_kr": "인텔",
    "sector": "Information Technology",
-   "price": 60.1,
-   "avg_dollar_vol_b": 5.92,
+   "price": 63.06,
+   "avg_dollar_vol_b": 5.94,
    "roll_min_b": 1.69,
-   "interest_ratio": 1.27
+   "interest_ratio": 1.26
   },
   {
    "ticker": "GOOG",
    "name": "Alphabet Inc. (Class C)",
    "name_kr": "알파벳 C",
    "sector": "Communication Services",
-   "price": 289.17,
-   "avg_dollar_vol_b": 5.82,
+   "price": 287.74,
+   "avg_dollar_vol_b": 5.83,
    "roll_min_b": 3.42,
-   "interest_ratio": 1.22
+   "interest_ratio": 1.23
   },
   {
    "ticker": "ORCL",
    "name": "Oracle Corporation",
    "name_kr": "오라클",
    "sector": "Information Technology",
-   "price": 106.6,
-   "avg_dollar_vol_b": 4.07,
+   "price": 107.69,
+   "avg_dollar_vol_b": 4.08,
    "roll_min_b": 1.41,
-   "interest_ratio": 1.04
+   "interest_ratio": 0.96
   },
   {
    "ticker": "NFLX",
    "name": "Netflix",
    "name_kr": "넷플릭스",
    "sector": "Communication Services",
-   "price": 60.29,
-   "avg_dollar_vol_b": 3.82,
+   "price": 59.78,
+   "avg_dollar_vol_b": 3.83,
    "roll_min_b": 2.5,
-   "interest_ratio": 0.6
+   "interest_ratio": 0.61
   },
   {
    "ticker": "MRVL",
    "name": "Marvell Technology",
    "name_kr": "마벨 테크놀로지",
    "sector": "Information Technology",
-   "price": 150.99,
-   "avg_dollar_vol_b": 3.34,
+   "price": 161.45,
+   "avg_dollar_vol_b": 3.36,
    "roll_min_b": 1.15,
-   "interest_ratio": 1.45
+   "interest_ratio": 1.48
   },
   {
    "ticker": "LLY",
    "name": "Lilly (Eli)",
    "name_kr": "일라이 릴리",
    "sector": "Health Care",
-   "price": 1414.16,
-   "avg_dollar_vol_b": 3.21,
+   "price": 1390.95,
+   "avg_dollar_vol_b": 3.22,
    "roll_min_b": 2.79,
-   "interest_ratio": 1.35
+   "interest_ratio": 1.38
   },
   {
    "ticker": "UNH",
    "name": "UnitedHealth Group",
    "name_kr": "유나이티드헬스 그룹",
    "sector": "Health Care",
-   "price": 357.43,
-   "avg_dollar_vol_b": 3.19,
+   "price": 362.97,
+   "avg_dollar_vol_b": 3.2,
    "roll_min_b": 1.95,
-   "interest_ratio": 0.86
+   "interest_ratio": 0.89
   },
   {
    "ticker": "HOOD",
    "name": "Robinhood Markets",
    "name_kr": null,
    "sector": "Financials",
-   "price": 75.29,
+   "price": 73.2,
    "avg_dollar_vol_b": 2.72,
-   "roll_min_b": 1.28,
-   "interest_ratio": 0.51
+   "roll_min_b": 1.31,
+   "interest_ratio": 0.54
   },
   {
    "ticker": "JPM",
    "name": "JPMorgan Chase",
    "name_kr": "JP모건 체이스",
    "sector": "Financials",
-   "price": 326.26,
-   "avg_dollar_vol_b": 2.62,
-   "roll_min_b": 2.21,
-   "interest_ratio": 0.89
+   "price": 320.91,
+   "avg_dollar_vol_b": 2.63,
+   "roll_min_b": 2.24,
+   "interest_ratio": 0.9
   },
   {
    "ticker": "APP",
    "name": "AppLovin",
    "name_kr": "앱러빈",
    "sector": "Communication Services",
-   "price": 423.7,
+   "price": 400.83,
    "avg_dollar_vol_b": 2.57,
    "roll_min_b": 1.49,
-   "interest_ratio": 0.87
+   "interest_ratio": 0.89
   },
   {
    "ticker": "COIN",
    "name": "Coinbase",
    "name_kr": "코인베이스",
    "sector": "Financials",
-   "price": 108.9,
+   "price": 97.38,
    "avg_dollar_vol_b": 2.46,
    "roll_min_b": 1.28,
-   "interest_ratio": 0.42
+   "interest_ratio": 0.45
   },
   {
    "ticker": "BRK-B",
    "name": "Berkshire Hathaway",
    "name_kr": "버크셔 해서웨이 B",
    "sector": "Financials",
-   "price": 573.4,
+   "price": 574.46,
    "avg_dollar_vol_b": 2.36,
-   "roll_min_b": 1.93,
-   "interest_ratio": 1.27
+   "roll_min_b": 1.94,
+   "interest_ratio": 1.28
   },
   {
    "ticker": "V",
    "name": "Visa Inc.",
    "name_kr": "비자",
    "sector": "Financials",
-   "price": 431.98,
+   "price": 430.33,
    "avg_dollar_vol_b": 2.35,
    "roll_min_b": 1.97,
-   "interest_ratio": 1.28
+   "interest_ratio": 1.32
   },
   {
    "ticker": "AMAT",
    "name": "Applied Materials",
    "name_kr": "어플라이드 머티어리얼즈",
    "sector": "Information Technology",
-   "price": 333.74,
+   "price": 344.08,
    "avg_dollar_vol_b": 2.34,
    "roll_min_b": 1.09,
-   "interest_ratio": 1.29
+   "interest_ratio": 1.32
   },
   {
    "ticker": "WMT",
    "name": "Walmart",
    "name_kr": "월마트",
    "sector": "Consumer Staples",
-   "price": 128.18,
-   "avg_dollar_vol_b": 2.32,
+   "price": 126.04,
+   "avg_dollar_vol_b": 2.33,
    "roll_min_b": 1.49,
-   "interest_ratio": 1.35
+   "interest_ratio": 1.4
   },
   {
    "ticker": "CRM",
    "name": "Salesforce",
    "name_kr": "세일즈포스",
    "sector": "Information Technology",
-   "price": 192.74,
-   "avg_dollar_vol_b": 2.27,
+   "price": 182.88,
+   "avg_dollar_vol_b": 2.28,
    "roll_min_b": 1.87,
-   "interest_ratio": 0.63
-  },
-  {
-   "ticker": "XOM",
-   "name": "ExxonMobil",
-   "name_kr": "엑슨모빌",
-   "sector": "Energy",
-   "price": 164.11,
-   "avg_dollar_vol_b": 2.13,
-   "roll_min_b": 1.58,
-   "interest_ratio": 1.14
+   "interest_ratio": 0.74
   },
   {
    "ticker": "COST",
    "name": "Costco",
    "name_kr": "코스트코",
    "sector": "Consumer Staples",
-   "price": 1087.64,
-   "avg_dollar_vol_b": 2.12,
+   "price": 1095.26,
+   "avg_dollar_vol_b": 2.13,
    "roll_min_b": 1.76,
-   "interest_ratio": 1.29
+   "interest_ratio": 1.34
+  },
+  {
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "name_kr": "엑슨모빌",
+   "sector": "Energy",
+   "price": 161.36,
+   "avg_dollar_vol_b": 2.13,
+   "roll_min_b": 1.58,
+   "interest_ratio": 1.15
   },
   {
    "ticker": "GEV",
    "name": "GE Vernova",
    "name_kr": "GE 버노바",
    "sector": "Industrials",
-   "price": 805.77,
-   "avg_dollar_vol_b": 2.02,
-   "roll_min_b": 1.25,
-   "interest_ratio": 1.65
+   "price": 841.39,
+   "avg_dollar_vol_b": 2.03,
+   "roll_min_b": 1.27,
+   "interest_ratio": 1.67
   },
   {
    "ticker": "LRCX",
    "name": "Lam Research",
    "name_kr": "램리서치",
    "sector": "Information Technology",
-   "price": 199.96,
+   "price": 210.94,
    "avg_dollar_vol_b": 2.01,
    "roll_min_b": 0.87,
-   "interest_ratio": 1.43
+   "interest_ratio": 1.46
   },
   {
    "ticker": "QCOM",
    "name": "Qualcomm",
    "name_kr": "퀄컴",
    "sector": "Information Technology",
-   "price": 168.02,
-   "avg_dollar_vol_b": 1.93,
+   "price": 169.03,
+   "avg_dollar_vol_b": 1.94,
    "roll_min_b": 1.18,
-   "interest_ratio": 1.29
+   "interest_ratio": 1.3
   },
   {
    "ticker": "NOW",
    "name": "ServiceNow",
    "name_kr": "서비스나우",
    "sector": "Information Technology",
-   "price": 89.64,
-   "avg_dollar_vol_b": 1.88,
+   "price": 87.74,
+   "avg_dollar_vol_b": 1.89,
    "roll_min_b": 1.25,
-   "interest_ratio": 0.81
+   "interest_ratio": 0.85
   },
   {
    "ticker": "BAC",
    "name": "Bank of America",
    "name_kr": "뱅크오브아메리카",
    "sector": "Financials",
-   "price": 48.94,
+   "price": 47.49,
    "avg_dollar_vol_b": 1.87,
-   "roll_min_b": 1.49,
+   "roll_min_b": 1.53,
    "interest_ratio": 0.92
   },
   {
@@ -355,97 +355,97 @@
    "name": "Goldman Sachs",
    "name_kr": "골드만삭스",
    "sector": "Financials",
-   "price": 849.94,
-   "avg_dollar_vol_b": 1.76,
+   "price": 842.57,
+   "avg_dollar_vol_b": 1.75,
    "roll_min_b": 1.3,
-   "interest_ratio": 1.21
-  },
-  {
-   "ticker": "SMCI",
-   "name": "Supermicro",
-   "name_kr": "슈퍼마이크로",
-   "sector": "Information Technology",
-   "price": 25.48,
-   "avg_dollar_vol_b": 1.73,
-   "roll_min_b": 0.89,
-   "interest_ratio": 0.72
+   "interest_ratio": 1.25
   },
   {
    "ticker": "CSCO",
    "name": "Cisco",
    "name_kr": "시스코",
    "sector": "Information Technology",
-   "price": 101.4,
+   "price": 109.06,
+   "avg_dollar_vol_b": 1.73,
+   "roll_min_b": 1.16,
+   "interest_ratio": 1.36
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Supermicro",
+   "name_kr": "슈퍼마이크로",
+   "sector": "Information Technology",
+   "price": 25.93,
    "avg_dollar_vol_b": 1.72,
-   "roll_min_b": 1.14,
-   "interest_ratio": 1.29
+   "roll_min_b": 0.89,
+   "interest_ratio": 0.7
   },
   {
    "ticker": "CRWD",
    "name": "CrowdStrike",
    "name_kr": "크라우드스트라이크",
    "sector": "Information Technology",
-   "price": 229.55,
-   "avg_dollar_vol_b": 1.69,
+   "price": 271.62,
+   "avg_dollar_vol_b": 1.7,
    "roll_min_b": 1.16,
-   "interest_ratio": 1.54
+   "interest_ratio": 1.7
   },
   {
    "ticker": "DELL",
    "name": "Dell Technologies",
    "name_kr": "델 테크놀로지스",
    "sector": "Information Technology",
-   "price": 352.25,
+   "price": 376.18,
    "avg_dollar_vol_b": 1.69,
    "roll_min_b": 0.63,
-   "interest_ratio": 2.01
+   "interest_ratio": 2.08
   },
   {
    "ticker": "MA",
    "name": "Mastercard",
    "name_kr": "마스터카드",
    "sector": "Financials",
-   "price": 672.87,
-   "avg_dollar_vol_b": 1.67,
-   "roll_min_b": 1.36,
-   "interest_ratio": 1.16
+   "price": 666.83,
+   "avg_dollar_vol_b": 1.68,
+   "roll_min_b": 1.38,
+   "interest_ratio": 1.18
   },
   {
    "ticker": "JNJ",
    "name": "Johnson & Johnson",
    "name_kr": "존슨앤드존슨",
    "sector": "Health Care",
-   "price": 269.89,
-   "avg_dollar_vol_b": 1.66,
+   "price": 264.3,
+   "avg_dollar_vol_b": 1.67,
    "roll_min_b": 1.19,
-   "interest_ratio": 1.35
+   "interest_ratio": 1.37
   },
   {
    "ticker": "CAT",
    "name": "Caterpillar Inc.",
    "name_kr": "캐터필러",
    "sector": "Industrials",
-   "price": 593.96,
-   "avg_dollar_vol_b": 1.64,
-   "roll_min_b": 0.8,
-   "interest_ratio": 1.31
+   "price": 596.19,
+   "avg_dollar_vol_b": 1.65,
+   "roll_min_b": 0.81,
+   "interest_ratio": 1.3
   },
   {
    "ticker": "TXN",
    "name": "Texas Instruments",
    "name_kr": "텍사스 인스트루먼트",
    "sector": "Information Technology",
-   "price": 286.62,
+   "price": 294.63,
    "avg_dollar_vol_b": 1.6,
-   "roll_min_b": 1.1,
-   "interest_ratio": 1.61
+   "roll_min_b": 1.11,
+   "interest_ratio": 1.6
   },
   {
    "ticker": "BA",
    "name": "Boeing",
    "name_kr": "보잉",
    "sector": "Industrials",
-   "price": 174.46,
+   "price": 173.53,
    "avg_dollar_vol_b": 1.58,
    "roll_min_b": 1.19,
    "interest_ratio": 0.74
@@ -455,167 +455,167 @@
    "name": "Palo Alto Networks",
    "name_kr": "팔로알토 네트웍스",
    "sector": "Information Technology",
-   "price": 396.01,
-   "avg_dollar_vol_b": 1.56,
+   "price": 461.91,
+   "avg_dollar_vol_b": 1.58,
    "roll_min_b": 0.91,
-   "interest_ratio": 1.79
+   "interest_ratio": 2.01
   },
   {
    "ticker": "UBER",
    "name": "Uber",
    "name_kr": "우버",
    "sector": "Industrials",
-   "price": 66.01,
+   "price": 65.34,
    "avg_dollar_vol_b": 1.56,
    "roll_min_b": 1.22,
-   "interest_ratio": 0.81
+   "interest_ratio": 0.83
   },
   {
    "ticker": "CVX",
    "name": "Chevron Corporation",
    "name_kr": "셰브론",
    "sector": "Energy",
-   "price": 216.99,
+   "price": 212.33,
    "avg_dollar_vol_b": 1.55,
    "roll_min_b": 1.09,
-   "interest_ratio": 1.16
+   "interest_ratio": 1.17
   },
   {
    "ticker": "ADBE",
    "name": "Adobe Inc.",
    "name_kr": "어도비",
    "sector": "Information Technology",
-   "price": 221.47,
+   "price": 217.81,
    "avg_dollar_vol_b": 1.46,
    "roll_min_b": 1.11,
-   "interest_ratio": 0.6
+   "interest_ratio": 0.62
   },
   {
    "ticker": "IBM",
    "name": "IBM",
    "name_kr": "IBM",
    "sector": "Information Technology",
-   "price": 250.22,
-   "avg_dollar_vol_b": 1.44,
-   "roll_min_b": 1.0,
-   "interest_ratio": 0.7
+   "price": 274.67,
+   "avg_dollar_vol_b": 1.45,
+   "roll_min_b": 1.01,
+   "interest_ratio": 0.82
   },
   {
    "ticker": "KLAC",
    "name": "KLA Corporation",
    "name_kr": "KLA",
    "sector": "Information Technology",
-   "price": 148.26,
+   "price": 154.29,
    "avg_dollar_vol_b": 1.44,
    "roll_min_b": 0.75,
-   "interest_ratio": 1.44
+   "interest_ratio": 1.45
   },
   {
    "ticker": "GE",
    "name": "GE Aerospace",
    "name_kr": "GE 에어로스페이스",
    "sector": "Industrials",
-   "price": 338.65,
+   "price": 339.54,
    "avg_dollar_vol_b": 1.41,
-   "roll_min_b": 0.95,
-   "interest_ratio": 0.96
+   "roll_min_b": 0.96,
+   "interest_ratio": 0.97
   },
   {
    "ticker": "HD",
    "name": "Home Depot (The)",
    "name_kr": "홈디포",
    "sector": "Consumer Discretionary",
-   "price": 357.04,
-   "avg_dollar_vol_b": 1.4,
+   "price": 354.87,
+   "avg_dollar_vol_b": 1.41,
    "roll_min_b": 1.18,
-   "interest_ratio": 1.31
-  },
-  {
-   "ticker": "C",
-   "name": "Citigroup",
-   "name_kr": "씨티그룹",
-   "sector": "Financials",
-   "price": 119.46,
-   "avg_dollar_vol_b": 1.33,
-   "roll_min_b": 0.97,
-   "interest_ratio": 0.94
-  },
-  {
-   "ticker": "PG",
-   "name": "Procter & Gamble",
-   "name_kr": "프록터앤갬블",
-   "sector": "Consumer Staples",
-   "price": 173.98,
-   "avg_dollar_vol_b": 1.33,
-   "roll_min_b": 1.05,
-   "interest_ratio": 1.2
+   "interest_ratio": 1.34
   },
   {
    "ticker": "ABBV",
    "name": "AbbVie",
    "name_kr": "애브비",
    "sector": "Health Care",
-   "price": 287.45,
-   "avg_dollar_vol_b": 1.32,
+   "price": 285.6,
+   "avg_dollar_vol_b": 1.33,
    "roll_min_b": 1.01,
-   "interest_ratio": 1.24
+   "interest_ratio": 1.25
+  },
+  {
+   "ticker": "C",
+   "name": "Citigroup",
+   "name_kr": "씨티그룹",
+   "sector": "Financials",
+   "price": 117.61,
+   "avg_dollar_vol_b": 1.33,
+   "roll_min_b": 0.97,
+   "interest_ratio": 0.95
+  },
+  {
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "name_kr": "프록터앤갬블",
+   "sector": "Consumer Staples",
+   "price": 175.15,
+   "avg_dollar_vol_b": 1.33,
+   "roll_min_b": 1.05,
+   "interest_ratio": 1.23
   },
   {
    "ticker": "VRT",
    "name": "Vertiv",
    "name_kr": "버티브",
    "sector": "Industrials",
-   "price": 199.14,
+   "price": 205.57,
    "avg_dollar_vol_b": 1.32,
    "roll_min_b": 0.77,
-   "interest_ratio": 1.08
+   "interest_ratio": 1.09
   },
   {
    "ticker": "BKNG",
    "name": "Booking Holdings",
    "name_kr": "부킹홀딩스",
    "sector": "Consumer Discretionary",
-   "price": 151.2,
+   "price": 147.92,
    "avg_dollar_vol_b": 1.3,
    "roll_min_b": 1.06,
-   "interest_ratio": 0.84
+   "interest_ratio": 0.83
   },
   {
    "ticker": "INTU",
    "name": "Intuit",
    "name_kr": "인튜이트",
    "sector": "Information Technology",
-   "price": 272.39,
-   "avg_dollar_vol_b": 1.29,
+   "price": 272.51,
+   "avg_dollar_vol_b": 1.3,
    "roll_min_b": 1.05,
-   "interest_ratio": 0.79
+   "interest_ratio": 0.82
   },
   {
    "ticker": "MRK",
    "name": "Merck & Co.",
    "name_kr": "머크",
    "sector": "Health Care",
-   "price": 144.6,
+   "price": 142.75,
    "avg_dollar_vol_b": 1.27,
    "roll_min_b": 0.95,
-   "interest_ratio": 1.14
+   "interest_ratio": 1.17
   },
   {
    "ticker": "KO",
    "name": "Coca-Cola Company (The)",
    "name_kr": "코카콜라",
    "sector": "Consumer Staples",
-   "price": 95.43,
+   "price": 94.85,
    "avg_dollar_vol_b": 1.25,
    "roll_min_b": 1.0,
-   "interest_ratio": 1.55
+   "interest_ratio": 1.6
   },
   {
    "ticker": "WFC",
    "name": "Wells Fargo",
    "name_kr": "웰스파고",
    "sector": "Financials",
-   "price": 82.71,
+   "price": 81.06,
    "avg_dollar_vol_b": 1.24,
    "roll_min_b": 1.11,
    "interest_ratio": 0.76
@@ -625,127 +625,127 @@
    "name": "Analog Devices",
    "name_kr": "아날로그 디바이시스",
    "sector": "Information Technology",
-   "price": 360.23,
-   "avg_dollar_vol_b": 1.16,
-   "roll_min_b": 0.75,
-   "interest_ratio": 1.91
+   "price": 365.89,
+   "avg_dollar_vol_b": 1.17,
+   "roll_min_b": 0.76,
+   "interest_ratio": 1.96
   },
   {
    "ticker": "TMO",
    "name": "Thermo Fisher Scientific",
    "name_kr": "서모피셔 사이언티픽",
    "sector": "Health Care",
-   "price": 697.64,
-   "avg_dollar_vol_b": 1.16,
+   "price": 694.51,
+   "avg_dollar_vol_b": 1.17,
    "roll_min_b": 0.97,
-   "interest_ratio": 1.1
-  },
-  {
-   "ticker": "ANET",
-   "name": "Arista Networks",
-   "name_kr": "아리스타 네트웍스",
-   "sector": "Information Technology",
-   "price": 196.27,
-   "avg_dollar_vol_b": 1.15,
-   "roll_min_b": 0.89,
-   "interest_ratio": 1.48
+   "interest_ratio": 1.15
   },
   {
    "ticker": "ACN",
    "name": "Accenture",
    "name_kr": "액센츄어",
    "sector": "Information Technology",
-   "price": 232.28,
-   "avg_dollar_vol_b": 1.14,
-   "roll_min_b": 0.93,
-   "interest_ratio": 0.96
+   "price": 249.7,
+   "avg_dollar_vol_b": 1.15,
+   "roll_min_b": 0.94,
+   "interest_ratio": 0.98
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "name_kr": "아리스타 네트웍스",
+   "sector": "Information Technology",
+   "price": 201.15,
+   "avg_dollar_vol_b": 1.15,
+   "roll_min_b": 0.89,
+   "interest_ratio": 1.51
   },
   {
    "ticker": "PEP",
    "name": "PepsiCo",
    "name_kr": "펩시코",
    "sector": "Consumer Staples",
-   "price": 143.3,
+   "price": 139.51,
    "avg_dollar_vol_b": 1.13,
    "roll_min_b": 0.96,
-   "interest_ratio": 1.14
+   "interest_ratio": 1.16
   },
   {
    "ticker": "MCD",
    "name": "McDonald's",
    "name_kr": "맥도날드",
    "sector": "Consumer Discretionary",
-   "price": 276.57,
-   "avg_dollar_vol_b": 1.08,
+   "price": 281.0,
+   "avg_dollar_vol_b": 1.09,
    "roll_min_b": 0.88,
-   "interest_ratio": 1.33
+   "interest_ratio": 1.35
   },
   {
    "ticker": "PFE",
    "name": "Pfizer",
    "name_kr": "화이자",
    "sector": "Health Care",
-   "price": 28.73,
+   "price": 28.32,
    "avg_dollar_vol_b": 1.08,
    "roll_min_b": 0.89,
-   "interest_ratio": 0.92
+   "interest_ratio": 0.9
   },
   {
    "ticker": "T",
    "name": "AT&T",
    "name_kr": "AT&T",
    "sector": "Communication Services",
-   "price": 23.08,
+   "price": 22.89,
    "avg_dollar_vol_b": 1.05,
    "roll_min_b": 0.82,
-   "interest_ratio": 0.89
+   "interest_ratio": 0.92
   },
   {
    "ticker": "NKE",
    "name": "Nike, Inc.",
    "name_kr": "나이키",
    "sector": "Consumer Discretionary",
-   "price": 35.63,
+   "price": 36.05,
    "avg_dollar_vol_b": 1.05,
    "roll_min_b": 0.87,
-   "interest_ratio": 0.86
-  },
-  {
-   "ticker": "LIN",
-   "name": "Linde plc",
-   "name_kr": "린데",
-   "sector": "Materials",
-   "price": 522.38,
-   "avg_dollar_vol_b": 1.04,
-   "roll_min_b": 0.75,
-   "interest_ratio": 1.09
-  },
-  {
-   "ticker": "DIS",
-   "name": "Walt Disney Company (The)",
-   "name_kr": "월트디즈니",
-   "sector": "Communication Services",
-   "price": 130.27,
-   "avg_dollar_vol_b": 1.04,
-   "roll_min_b": 0.87,
-   "interest_ratio": 1.36
+   "interest_ratio": 0.87
   },
   {
    "ticker": "ISRG",
    "name": "Intuitive Surgical",
    "name_kr": "인튜이티브 서지컬",
    "sector": "Health Care",
-   "price": 415.83,
-   "avg_dollar_vol_b": 1.03,
-   "roll_min_b": 0.88,
-   "interest_ratio": 0.98
+   "price": 419.0,
+   "avg_dollar_vol_b": 1.04,
+   "roll_min_b": 0.89,
+   "interest_ratio": 1.01
+  },
+  {
+   "ticker": "LIN",
+   "name": "Linde plc",
+   "name_kr": "린데",
+   "sector": "Materials",
+   "price": 528.14,
+   "avg_dollar_vol_b": 1.04,
+   "roll_min_b": 0.75,
+   "interest_ratio": 1.11
+  },
+  {
+   "ticker": "DIS",
+   "name": "Walt Disney Company (The)",
+   "name_kr": "월트디즈니",
+   "sector": "Communication Services",
+   "price": 129.91,
+   "avg_dollar_vol_b": 1.04,
+   "roll_min_b": 0.87,
+   "interest_ratio": 1.4
   },
   {
    "ticker": "CVNA",
    "name": "Carvana",
    "name_kr": "카바나",
    "sector": "Consumer Discretionary",
-   "price": 73.93,
+   "price": 71.04,
    "avg_dollar_vol_b": 1.02,
    "roll_min_b": 0.55,
    "interest_ratio": 0.63
@@ -755,99 +755,99 @@
    "name": "T-Mobile US",
    "name_kr": "T모바일 US",
    "sector": "Communication Services",
-   "price": 171.82,
+   "price": 168.72,
    "avg_dollar_vol_b": 1.02,
    "roll_min_b": 0.81,
-   "interest_ratio": 0.81
+   "interest_ratio": 0.82
   },
   {
    "ticker": "VZ",
    "name": "Verizon",
    "name_kr": "버라이즌",
    "sector": "Communication Services",
-   "price": 47.52,
+   "price": 47.42,
    "avg_dollar_vol_b": 1.01,
    "roll_min_b": 0.68,
-   "interest_ratio": 0.92
+   "interest_ratio": 0.91
   },
   {
    "ticker": "RDDT",
    "name": "Reddit",
    "name_kr": null,
    "sector": "Communication Services",
-   "price": 97.07,
+   "price": 97.58,
    "avg_dollar_vol_b": 1.0,
-   "roll_min_b": 0.69,
-   "interest_ratio": 0.48
+   "roll_min_b": 0.68,
+   "interest_ratio": 0.46
   },
   {
    "ticker": "MS",
    "name": "Morgan Stanley",
    "name_kr": "모건스탠리",
    "sector": "Financials",
-   "price": 176.28,
+   "price": 173.69,
    "avg_dollar_vol_b": 0.98,
    "roll_min_b": 0.7,
-   "interest_ratio": 1.18
+   "interest_ratio": 1.2
   },
   {
    "ticker": "CEG",
    "name": "Constellation Energy",
    "name_kr": "컨스텔레이션 에너지",
    "sector": "Utilities",
-   "price": 260.63,
+   "price": 263.5,
    "avg_dollar_vol_b": 0.95,
    "roll_min_b": 0.72,
-   "interest_ratio": 1.1
+   "interest_ratio": 1.11
   },
   {
    "ticker": "ETN",
    "name": "Eaton Corporation",
    "name_kr": "이튼",
    "sector": "Industrials",
-   "price": 351.99,
+   "price": 356.04,
    "avg_dollar_vol_b": 0.94,
    "roll_min_b": 0.72,
-   "interest_ratio": 1.19
+   "interest_ratio": 1.18
   },
   {
    "ticker": "ABT",
    "name": "Abbott Laboratories",
    "name_kr": "애보트",
    "sector": "Health Care",
-   "price": 107.27,
+   "price": 102.11,
    "avg_dollar_vol_b": 0.93,
-   "roll_min_b": 0.69,
-   "interest_ratio": 0.88
+   "roll_min_b": 0.7,
+   "interest_ratio": 0.91
   },
   {
    "ticker": "AXP",
    "name": "American Express",
    "name_kr": "아메리칸 익스프레스",
    "sector": "Financials",
-   "price": 321.08,
-   "avg_dollar_vol_b": 0.92,
-   "roll_min_b": 0.72,
-   "interest_ratio": 0.93
+   "price": 313.06,
+   "avg_dollar_vol_b": 0.93,
+   "roll_min_b": 0.74,
+   "interest_ratio": 0.95
   },
   {
    "ticker": "AMGN",
    "name": "Amgen",
    "name_kr": "암젠",
    "sector": "Health Care",
-   "price": 485.38,
+   "price": 477.52,
    "avg_dollar_vol_b": 0.91,
    "roll_min_b": 0.61,
-   "interest_ratio": 1.43
+   "interest_ratio": 1.48
   },
   {
    "ticker": "DASH",
    "name": "DoorDash",
    "name_kr": null,
    "sector": "Consumer Discretionary",
-   "price": 174.62,
+   "price": 174.53,
    "avg_dollar_vol_b": 0.9,
-   "roll_min_b": 0.59,
+   "roll_min_b": 0.6,
    "interest_ratio": 1.11
   },
   {
@@ -855,47 +855,47 @@
    "name": "Philip Morris International",
    "name_kr": "필립모리스",
    "sector": "Consumer Staples",
-   "price": 185.32,
+   "price": 188.05,
    "avg_dollar_vol_b": 0.9,
-   "roll_min_b": 0.7,
-   "interest_ratio": 1.25
+   "roll_min_b": 0.71,
+   "interest_ratio": 1.31
   },
   {
    "ticker": "BSX",
    "name": "Boston Scientific",
    "name_kr": null,
    "sector": "Health Care",
-   "price": 44.1,
+   "price": 44.12,
    "avg_dollar_vol_b": 0.89,
-   "roll_min_b": 0.56,
-   "interest_ratio": 0.75
+   "roll_min_b": 0.57,
+   "interest_ratio": 0.76
   },
   {
    "ticker": "SNPS",
    "name": "Synopsys",
    "name_kr": null,
    "sector": "Information Technology",
-   "price": 424.6,
+   "price": 425.95,
    "avg_dollar_vol_b": 0.89,
    "roll_min_b": 0.57,
-   "interest_ratio": 0.79
+   "interest_ratio": 0.82
   },
   {
    "ticker": "GILD",
    "name": "Gilead Sciences",
    "name_kr": null,
    "sector": "Health Care",
-   "price": 175.49,
+   "price": 171.8,
    "avg_dollar_vol_b": 0.88,
-   "roll_min_b": 0.68,
-   "interest_ratio": 1.22
+   "roll_min_b": 0.69,
+   "interest_ratio": 1.25
   },
   {
    "ticker": "VST",
    "name": "Vistra Corp.",
    "name_kr": "비스트라",
    "sector": "Utilities",
-   "price": 133.92,
+   "price": 133.72,
    "avg_dollar_vol_b": 0.88,
    "roll_min_b": 0.64,
    "interest_ratio": 0.88
@@ -905,117 +905,117 @@
    "name": "Charles Schwab Corporation",
    "name_kr": "찰스슈왑",
    "sector": "Financials",
-   "price": 93.74,
+   "price": 90.53,
    "avg_dollar_vol_b": 0.87,
    "roll_min_b": 0.67,
-   "interest_ratio": 1.0
+   "interest_ratio": 1.04
   },
   {
    "ticker": "DHR",
    "name": "Danaher Corporation",
    "name_kr": "다나허",
    "sector": "Health Care",
-   "price": 229.34,
+   "price": 228.38,
    "avg_dollar_vol_b": 0.85,
    "roll_min_b": 0.74,
-   "interest_ratio": 0.87
+   "interest_ratio": 0.88
   },
   {
    "ticker": "HON",
    "name": "Honeywell Technologies",
    "name_kr": "하니웰",
    "sector": "Industrials",
-   "price": 233.42,
+   "price": 237.32,
    "avg_dollar_vol_b": 0.85,
    "roll_min_b": 0.59,
-   "interest_ratio": 0.72
+   "interest_ratio": 0.74
   },
   {
    "ticker": "NEE",
    "name": "NextEra Energy",
    "name_kr": "넥스트에라 에너지",
    "sector": "Utilities",
-   "price": 87.66,
+   "price": 87.44,
    "avg_dollar_vol_b": 0.85,
    "roll_min_b": 0.68,
-   "interest_ratio": 1.19
-  },
-  {
-   "ticker": "COF",
-   "name": "Capital One",
-   "name_kr": null,
-   "sector": "Financials",
-   "price": 184.59,
-   "avg_dollar_vol_b": 0.84,
-   "roll_min_b": 0.57,
-   "interest_ratio": 1.05
+   "interest_ratio": 1.22
   },
   {
    "ticker": "RTX",
    "name": "RTX Corporation",
    "name_kr": "RTX",
    "sector": "Industrials",
-   "price": 202.78,
-   "avg_dollar_vol_b": 0.84,
-   "roll_min_b": 0.55,
-   "interest_ratio": 1.02
+   "price": 205.49,
+   "avg_dollar_vol_b": 0.85,
+   "roll_min_b": 0.56,
+   "interest_ratio": 1.05
   },
   {
-   "ticker": "SBUX",
-   "name": "Starbucks",
-   "name_kr": "스타벅스",
-   "sector": "Consumer Discretionary",
-   "price": 111.56,
+   "ticker": "COF",
+   "name": "Capital One",
+   "name_kr": null,
+   "sector": "Financials",
+   "price": 179.46,
    "avg_dollar_vol_b": 0.84,
-   "roll_min_b": 0.7,
-   "interest_ratio": 1.0
+   "roll_min_b": 0.58,
+   "interest_ratio": 1.08
   },
   {
    "ticker": "PYPL",
    "name": "PayPal",
    "name_kr": "페이팔",
    "sector": "Financials",
-   "price": 60.23,
-   "avg_dollar_vol_b": 0.83,
-   "roll_min_b": 0.61,
-   "interest_ratio": 0.64
+   "price": 58.03,
+   "avg_dollar_vol_b": 0.84,
+   "roll_min_b": 0.62,
+   "interest_ratio": 0.68
+  },
+  {
+   "ticker": "SBUX",
+   "name": "Starbucks",
+   "name_kr": "스타벅스",
+   "sector": "Consumer Discretionary",
+   "price": 109.4,
+   "avg_dollar_vol_b": 0.84,
+   "roll_min_b": 0.7,
+   "interest_ratio": 1.03
   },
   {
    "ticker": "DDOG",
    "name": "Datadog",
    "name_kr": null,
    "sector": "Information Technology",
-   "price": 183.54,
+   "price": 190.53,
    "avg_dollar_vol_b": 0.82,
    "roll_min_b": 0.5,
-   "interest_ratio": 1.11
+   "interest_ratio": 1.16
   },
   {
    "ticker": "CMCSA",
    "name": "Comcast",
    "name_kr": "컴캐스트",
    "sector": "Communication Services",
-   "price": 25.49,
+   "price": 24.91,
    "avg_dollar_vol_b": 0.81,
    "roll_min_b": 0.65,
-   "interest_ratio": 0.81
+   "interest_ratio": 0.82
   },
   {
    "ticker": "F",
    "name": "Ford Motor Company",
    "name_kr": null,
    "sector": "Consumer Discretionary",
-   "price": 11.66,
+   "price": 11.32,
    "avg_dollar_vol_b": 0.81,
    "roll_min_b": 0.55,
-   "interest_ratio": 0.67
+   "interest_ratio": 0.72
   },
   {
    "ticker": "COP",
    "name": "ConocoPhillips",
    "name_kr": "코노코필립스",
    "sector": "Energy",
-   "price": 141.8,
+   "price": 137.51,
    "avg_dollar_vol_b": 0.8,
    "roll_min_b": 0.57,
    "interest_ratio": 1.23
@@ -1025,167 +1025,167 @@
    "name": "Freeport-McMoRan",
    "name_kr": null,
    "sector": "Materials",
-   "price": 52.81,
+   "price": 53.82,
    "avg_dollar_vol_b": 0.8,
    "roll_min_b": 0.51,
-   "interest_ratio": 1.1
+   "interest_ratio": 1.13
   },
   {
    "ticker": "MDT",
    "name": "Medtronic",
    "name_kr": null,
    "sector": "Health Care",
-   "price": 94.03,
+   "price": 92.97,
    "avg_dollar_vol_b": 0.79,
    "roll_min_b": 0.56,
-   "interest_ratio": 1.03
+   "interest_ratio": 1.07
   },
   {
    "ticker": "SPGI",
    "name": "S&P Global",
    "name_kr": "S&P 글로벌",
    "sector": "Financials",
-   "price": 468.41,
+   "price": 460.91,
    "avg_dollar_vol_b": 0.79,
    "roll_min_b": 0.56,
-   "interest_ratio": 0.8
+   "interest_ratio": 0.82
   },
   {
    "ticker": "TJX",
    "name": "TJX Companies",
    "name_kr": "TJX",
    "sector": "Consumer Discretionary",
-   "price": 135.85,
-   "avg_dollar_vol_b": 0.78,
+   "price": 137.6,
+   "avg_dollar_vol_b": 0.79,
    "roll_min_b": 0.56,
-   "interest_ratio": 1.45
+   "interest_ratio": 1.47
   },
   {
    "ticker": "UNP",
    "name": "Union Pacific Corporation",
    "name_kr": "유니언 퍼시픽",
    "sector": "Industrials",
-   "price": 304.34,
+   "price": 301.96,
    "avg_dollar_vol_b": 0.77,
    "roll_min_b": 0.6,
-   "interest_ratio": 1.16
+   "interest_ratio": 1.21
   },
   {
    "ticker": "NXPI",
    "name": "NXP Semiconductors",
    "name_kr": "NXP 반도체",
    "sector": "Information Technology",
-   "price": 265.93,
+   "price": 286.82,
    "avg_dollar_vol_b": 0.75,
    "roll_min_b": 0.52,
-   "interest_ratio": 1.8
-  },
-  {
-   "ticker": "LMT",
-   "name": "Lockheed Martin",
-   "name_kr": "록히드마틴",
-   "sector": "Industrials",
-   "price": 606.46,
-   "avg_dollar_vol_b": 0.74,
-   "roll_min_b": 0.61,
-   "interest_ratio": 1.0
+   "interest_ratio": 1.89
   },
   {
    "ticker": "BLK",
    "name": "BlackRock",
    "name_kr": null,
    "sector": "Financials",
-   "price": 1173.32,
-   "avg_dollar_vol_b": 0.73,
+   "price": 1158.36,
+   "avg_dollar_vol_b": 0.74,
    "roll_min_b": 0.58,
-   "interest_ratio": 1.03
+   "interest_ratio": 1.05
+  },
+  {
+   "ticker": "LMT",
+   "name": "Lockheed Martin",
+   "name_kr": "록히드마틴",
+   "sector": "Industrials",
+   "price": 618.28,
+   "avg_dollar_vol_b": 0.74,
+   "roll_min_b": 0.61,
+   "interest_ratio": 1.02
   },
   {
    "ticker": "DE",
    "name": "Deere & Company",
    "name_kr": null,
    "sector": "Industrials",
-   "price": 646.55,
+   "price": 665.79,
    "avg_dollar_vol_b": 0.72,
    "roll_min_b": 0.58,
-   "interest_ratio": 1.27
+   "interest_ratio": 1.31
   },
   {
    "ticker": "PGR",
    "name": "Progressive Corporation",
    "name_kr": "프로그레시브",
    "sector": "Financials",
-   "price": 229.98,
-   "avg_dollar_vol_b": 0.69,
+   "price": 228.37,
+   "avg_dollar_vol_b": 0.7,
    "roll_min_b": 0.55,
-   "interest_ratio": 0.83
+   "interest_ratio": 0.85
   },
   {
    "ticker": "VRTX",
    "name": "Vertex Pharmaceuticals",
    "name_kr": null,
    "sector": "Health Care",
-   "price": 532.78,
+   "price": 532.75,
    "avg_dollar_vol_b": 0.69,
    "roll_min_b": 0.55,
-   "interest_ratio": 1.19
+   "interest_ratio": 1.17
   },
   {
    "ticker": "TGT",
    "name": "Target Corporation",
    "name_kr": "타깃",
    "sector": "Consumer Staples",
-   "price": 172.34,
+   "price": 175.93,
    "avg_dollar_vol_b": 0.68,
    "roll_min_b": 0.6,
-   "interest_ratio": 1.1
+   "interest_ratio": 1.15
   },
   {
    "ticker": "BMY",
    "name": "Bristol Myers Squibb",
    "name_kr": null,
    "sector": "Health Care",
-   "price": 63.29,
+   "price": 63.13,
    "avg_dollar_vol_b": 0.67,
    "roll_min_b": 0.53,
-   "interest_ratio": 0.96
+   "interest_ratio": 0.97
   },
   {
    "ticker": "CDNS",
    "name": "Cadence Design Systems",
    "name_kr": null,
    "sector": "Information Technology",
-   "price": 304.76,
+   "price": 306.2,
    "avg_dollar_vol_b": 0.67,
-   "roll_min_b": 0.53,
-   "interest_ratio": 0.93
+   "roll_min_b": 0.54,
+   "interest_ratio": 0.95
   },
   {
    "ticker": "CMG",
    "name": "Chipotle Mexican Grill",
    "name_kr": "치폴레",
    "sector": "Consumer Discretionary",
-   "price": 38.49,
+   "price": 38.6,
    "avg_dollar_vol_b": 0.67,
    "roll_min_b": 0.53,
-   "interest_ratio": 0.77
+   "interest_ratio": 0.78
   },
   {
    "ticker": "BX",
    "name": "Blackstone Inc.",
    "name_kr": null,
    "sector": "Financials",
-   "price": 123.06,
+   "price": 124.05,
    "avg_dollar_vol_b": 0.65,
    "roll_min_b": 0.52,
-   "interest_ratio": 0.83
+   "interest_ratio": 0.85
   },
   {
    "ticker": "LOW",
    "name": "Lowe's",
    "name_kr": "로우스",
    "sector": "Consumer Discretionary",
-   "price": 236.9,
+   "price": 238.08,
    "avg_dollar_vol_b": 0.65,
    "roll_min_b": 0.57,
    "interest_ratio": 1.2
@@ -1195,7 +1195,7 @@
    "name": "Royal Caribbean Group",
    "name_kr": null,
    "sector": "Consumer Discretionary",
-   "price": 330.68,
+   "price": 333.29,
    "avg_dollar_vol_b": 0.65,
    "roll_min_b": 0.5,
    "interest_ratio": 0.86
@@ -1205,30 +1205,30 @@
    "name": "Regeneron Pharmaceuticals",
    "name_kr": "리제네론",
    "sector": "Health Care",
-   "price": 1008.94,
+   "price": 1001.37,
    "avg_dollar_vol_b": 0.64,
    "roll_min_b": 0.51,
-   "interest_ratio": 1.38
+   "interest_ratio": 1.39
   },
   {
    "ticker": "SHW",
    "name": "Sherwin-Williams",
    "name_kr": "셔윈윌리엄스",
    "sector": "Materials",
-   "price": 359.26,
+   "price": 360.52,
    "avg_dollar_vol_b": 0.63,
    "roll_min_b": 0.52,
-   "interest_ratio": 1.15
+   "interest_ratio": 1.18
   },
   {
    "ticker": "TT",
    "name": "Trane Technologies",
    "name_kr": null,
    "sector": "Industrials",
-   "price": 423.79,
+   "price": 433.52,
    "avg_dollar_vol_b": 0.57,
    "roll_min_b": 0.5,
-   "interest_ratio": 1.09
+   "interest_ratio": 1.11
   }
  ]
 }
